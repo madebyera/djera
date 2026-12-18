@@ -1,0 +1,15 @@
+# Original media. The site uses the web-ready copies in assets/.
+/ABOUT ME/
+/CLUBS/
+/EVENTS/
+/General/
+/OTBASY ASTANA FEST/
+/QYZYLJAR MUSIC FEST/
+/SAMGAU/
+/Telegram/
+/logos/
+
+node_modules/
+Thumbs.db
+Desktop.ini
+*.log

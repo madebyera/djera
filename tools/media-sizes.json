@@ -1,0 +1,354 @@
+{
+  "gallery": {
+    "index": [
+      {
+        "source": "IMG_2966.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/index/IMG_2966.JPG.jpeg.webp",
+        "width": 1134,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3773.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/index/IMG_3773.JPG.jpeg.webp",
+        "width": 1133,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3892.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/index/IMG_3892.JPG.jpeg.webp",
+        "width": 1133,
+        "height": 1700
+      }
+    ],
+    "qyzyljar": [
+      {
+        "source": "IMG_3216.MOV",
+        "kind": "video",
+        "file": "gallery/qyzyljar/IMG_3216.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_3218.MP4",
+        "kind": "video",
+        "file": "gallery/qyzyljar/IMG_3218.MP4.mp4",
+        "width": 1080,
+        "height": 606
+      },
+      {
+        "source": "IMG_3239.MOV",
+        "kind": "video",
+        "file": "gallery/qyzyljar/IMG_3239.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_3241.MOV",
+        "kind": "video",
+        "file": "gallery/qyzyljar/IMG_3241.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_3311.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/qyzyljar/IMG_3311.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3314.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/qyzyljar/IMG_3314.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3799.MOV",
+        "kind": "video",
+        "file": "gallery/qyzyljar/IMG_3799.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      }
+    ],
+    "otbasy": [
+      {
+        "source": "IMG_3625.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3625.JPG.jpeg.webp",
+        "width": 1133,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3627.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3627.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1136
+      },
+      {
+        "source": "IMG_3633.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3633.JPG.jpeg.webp",
+        "width": 1360,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3634.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3634.JPG.jpeg.webp",
+        "width": 1360,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3635.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3635.JPG.jpeg.webp",
+        "width": 1360,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3636.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/otbasy/IMG_3636.JPG.jpeg.webp",
+        "width": 1360,
+        "height": 1700
+      }
+    ],
+    "samgau": [
+      {
+        "source": "IMG_3305.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3305.JPG.jpeg.webp",
+        "width": 1133,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3306.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3306.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3307.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3307.JPG.jpeg.webp",
+        "width": 1133,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3309.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3309.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3310.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3310.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3312.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3312.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1133
+      },
+      {
+        "source": "IMG_3313.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3313.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1134
+      },
+      {
+        "source": "IMG_3315.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3315.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1134
+      },
+      {
+        "source": "IMG_3316.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/samgau/IMG_3316.JPG.jpeg.webp",
+        "width": 1134,
+        "height": 1700
+      }
+    ],
+    "events": [
+      {
+        "source": "IMG_4598.MOV",
+        "kind": "video",
+        "file": "gallery/events/IMG_4598.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_4662.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/events/IMG_4662.JPG.jpeg.webp",
+        "width": 1134,
+        "height": 1700
+      },
+      {
+        "source": "IMG_4663.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/events/IMG_4663.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1134
+      },
+      {
+        "source": "IMG_4667.MP4",
+        "kind": "video",
+        "file": "gallery/events/IMG_4667.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_4668.MP4",
+        "kind": "video",
+        "file": "gallery/events/IMG_4668.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_4669.MP4",
+        "kind": "video",
+        "file": "gallery/events/IMG_4669.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_4670.MP4",
+        "kind": "video",
+        "file": "gallery/events/IMG_4670.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      }
+    ],
+    "clubs": [
+      {
+        "source": "IMG_2764.HEIC",
+        "kind": "photo",
+        "file": "gallery/clubs/IMG_2764.HEIC.webp",
+        "width": 1275,
+        "height": 1700
+      },
+      {
+        "source": "IMG_2906.HEIC",
+        "kind": "photo",
+        "file": "gallery/clubs/IMG_2906.HEIC.webp",
+        "width": 1275,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3679.HEIC",
+        "kind": "photo",
+        "file": "gallery/clubs/IMG_3679.HEIC.webp",
+        "width": 1275,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3931.MP4",
+        "kind": "video",
+        "file": "gallery/clubs/IMG_3931.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_3975.MP4",
+        "kind": "video",
+        "file": "gallery/clubs/IMG_3975.MP4.mp4",
+        "width": 606,
+        "height": 1080
+      },
+      {
+        "source": "IMG_4390.MOV",
+        "kind": "video",
+        "file": "gallery/clubs/IMG_4390.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      }
+    ],
+    "about": [
+      {
+        "source": "IMG_3285.HEIC",
+        "kind": "photo",
+        "file": "gallery/about/IMG_3285.HEIC.webp",
+        "width": 1275,
+        "height": 1700
+      },
+      {
+        "source": "IMG_3323.PNG",
+        "kind": "photo",
+        "file": "gallery/about/IMG_3323.PNG.webp",
+        "width": 1023,
+        "height": 1537
+      },
+      {
+        "source": "IMG_4184.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/about/IMG_4184.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1134
+      },
+      {
+        "source": "IMG_4460.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/about/IMG_4460.JPG.jpeg.webp",
+        "width": 1700,
+        "height": 1134
+      },
+      {
+        "source": "IMG_4660.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/about/IMG_4660.JPG.jpeg.webp",
+        "width": 1134,
+        "height": 1700
+      },
+      {
+        "source": "IMG_4661.JPG.jpeg",
+        "kind": "photo",
+        "file": "gallery/about/IMG_4661.JPG.jpeg.webp",
+        "width": 1134,
+        "height": 1700
+      },
+      {
+        "source": "IMG_4683.MOV",
+        "kind": "video",
+        "file": "gallery/about/IMG_4683.MOV.mp4",
+        "width": 606,
+        "height": 1080
+      }
+    ],
+    "telegram": [
+      {
+        "source": "IMG_4749.MP4",
+        "kind": "video",
+        "file": "gallery/telegram/IMG_4749.MP4.mp4",
+        "width": 886,
+        "height": 1920
+      }
+    ]
+  },
+  "brand": {
+    "logo-dark.png": {
+      "file": "logo-dark.png",
+      "width": 984,
+      "height": 313
+    },
+    "logo-light.png": {
+      "file": "logo-light.png",
+      "width": 984,
+      "height": 313
+    }
+  }
+}
